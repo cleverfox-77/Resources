@@ -1,0 +1,652 @@
+{
+ "entries": [
+  {
+   "circuit": "COTA2012",
+   "material": "roada",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 1.164,
+   "normalStrength": 0.55,
+   "meanBefore": 0.325,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "COTA2012",
+   "material": "roada_drs",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 1.156,
+   "normalStrength": 0.55,
+   "meanBefore": 0.34,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "COTA2012",
+   "material": "fillred",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 1.046,
+   "normalStrength": 0.55,
+   "meanBefore": 0.36,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Monza2020",
+   "material": "apsh-shader-norm.005",
+   "mode": "detail",
+   "tint": 0.755,
+   "detailTiling": 12.515,
+   "normalStrength": 0.55,
+   "meanBefore": 0.52,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Monza2020",
+   "material": "apsh-shader-scuro.005",
+   "mode": "detail",
+   "tint": 0.755,
+   "detailTiling": 13.96,
+   "normalStrength": 0.55,
+   "meanBefore": 0.52,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Monza2020",
+   "material": "apsh-shader2.005",
+   "mode": "detail",
+   "tint": 0.84,
+   "detailTiling": 20.894,
+   "normalStrength": 0.55,
+   "meanBefore": 0.495,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Bahrain",
+   "material": "Material_17.003",
+   "mode": "tint",
+   "tint": 0.943,
+   "detailTiling": 3.012,
+   "normalStrength": 0.55,
+   "meanBefore": 0.431,
+   "target": 0.42,
+   "solid": false
+  },
+  {
+   "circuit": "Bahrain",
+   "material": "Bahrainv3001791Mtl_73",
+   "mode": "detail",
+   "tint": 0.72,
+   "detailTiling": 15.012,
+   "normalStrength": 0.55,
+   "meanBefore": 0.549,
+   "target": 0.42,
+   "solid": false
+  },
+  {
+   "circuit": "MarinaBay",
+   "material": "11861Mtl",
+   "mode": "detail",
+   "tint": 0.62,
+   "detailTiling": 11.146,
+   "normalStrength": 0.55,
+   "meanBefore": 0.548,
+   "target": 0.4,
+   "solid": true
+  },
+  {
+   "circuit": "NurburgringGP2016",
+   "material": "Object6521Mtl.002",
+   "mode": "detail",
+   "tint": 0.885,
+   "detailTiling": 35.822,
+   "normalStrength": 0.55,
+   "meanBefore": 0.439,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "NurburgringGP2016",
+   "material": "Object3821Mtl.002",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 16.287,
+   "normalStrength": 0.55,
+   "meanBefore": 0.102,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Suzuka2001",
+   "material": "ROAD02",
+   "mode": "detail",
+   "tint": 0.9891,
+   "detailTiling": 9.413,
+   "normalStrength": 0.55,
+   "meanBefore": 0.402,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Suzuka2001",
+   "material": "ROAD06",
+   "mode": "detail",
+   "tint": 0.9626,
+   "detailTiling": 5.901,
+   "normalStrength": 0.55,
+   "meanBefore": 0.407,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Suzuka2001",
+   "material": "ROAD05",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 21.718,
+   "normalStrength": 0.55,
+   "meanBefore": 0.393,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Suzuka2001",
+   "material": "ROAD07",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 5.825,
+   "normalStrength": 0.55,
+   "meanBefore": 0.393,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Suzuka2001",
+   "material": "ROAD01",
+   "mode": "detail",
+   "tint": 0.9626,
+   "detailTiling": 9.112,
+   "normalStrength": 0.55,
+   "meanBefore": 0.407,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Suzuka2001",
+   "material": "ROAD03",
+   "mode": "detail",
+   "tint": 0.746,
+   "detailTiling": 4.361,
+   "normalStrength": 0.55,
+   "meanBefore": 0.457,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Suzuka2001",
+   "material": "ROAD04",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 3.559,
+   "normalStrength": 0.55,
+   "meanBefore": 0.608,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "YasMarina2021",
+   "material": "roada",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 3.704,
+   "normalStrength": 0.55,
+   "meanBefore": 0.28,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "MarinaBay",
+   "material": "181Mtl",
+   "mode": "solid",
+   "tint": 1.0,
+   "solid": true
+  },
+  {
+   "circuit": "MarinaBay",
+   "material": "1101Mtl",
+   "mode": "solid",
+   "tint": 1.0,
+   "solid": true
+  },
+  {
+   "circuit": "MarinaBay",
+   "material": "1111Mtl",
+   "mode": "solid",
+   "tint": 1.0,
+   "solid": true
+  },
+  {
+   "circuit": "MarinaBay",
+   "material": "1121Mtl",
+   "mode": "solid",
+   "tint": 1.0,
+   "solid": true
+  },
+  {
+   "circuit": "MarinaBay",
+   "material": "1141Mtl",
+   "mode": "solid",
+   "tint": 1.0,
+   "solid": true
+  },
+  {
+   "circuit": "MarinaBay",
+   "material": "1161Mtl",
+   "mode": "solid",
+   "tint": 1.0,
+   "solid": true
+  },
+  {
+   "circuit": "MarinaBay",
+   "material": "131Mtl",
+   "mode": "solid",
+   "tint": 1.0,
+   "solid": true
+  },
+  {
+   "circuit": "MarinaBay",
+   "material": "11341Mtl",
+   "mode": "solid",
+   "tint": 1.0,
+   "solid": true
+  },
+  {
+   "circuit": "Bahrain",
+   "material": "Bahrainv3001791Mtl_5",
+   "mode": "solid",
+   "tint": 1.0,
+   "solid": true
+  },
+  {
+   "circuit": "Bahrain",
+   "material": "Bahrainv3001791Mtl_8",
+   "mode": "solid",
+   "tint": 1.0,
+   "solid": true
+  },
+  {
+   "circuit": "Bahrain",
+   "material": "Bahrainv3001791Mtl_63",
+   "mode": "solid",
+   "tint": 1.0,
+   "solid": true
+  },
+  {
+   "circuit": "Bahrain",
+   "material": "Bahrainv3001791Mtl_84",
+   "mode": "solid",
+   "tint": 1.0,
+   "solid": true
+  },
+  {
+   "circuit": "Bahrain",
+   "material": "Bahrainv3001791Mtl_85",
+   "mode": "solid",
+   "tint": 1.0,
+   "solid": true
+  },
+  {
+   "circuit": "Bahrain",
+   "material": "Bahrainv3001791Mtl_94",
+   "mode": "solid",
+   "tint": 1.0,
+   "solid": true
+  },
+  {
+   "circuit": "SilverstoneGP",
+   "material": "Silverstone_Asphalt",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 16.0,
+   "normalStrength": 0.35,
+   "meanBefore": 0.339,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "SilverstoneGP",
+   "material": "Silverstone_RunOff",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 9.0,
+   "normalStrength": 0.35,
+   "meanBefore": 0.396,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "SilverstoneGP",
+   "material": "Silverstone_StreetAsphalt",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 9.0,
+   "normalStrength": 0.35,
+   "meanBefore": 0.378,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "SilverstoneGP",
+   "material": "Silverstone_PitLane",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 9.0,
+   "normalStrength": 0.35,
+   "meanBefore": 0.378,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Monaco",
+   "material": "Monaco_Asphalt",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 14.0,
+   "normalStrength": 0.36,
+   "meanBefore": 0.317,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Monaco",
+   "material": "Monaco_AsphaltB",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 14.0,
+   "normalStrength": 0.36,
+   "meanBefore": 0.28,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Monaco",
+   "material": "Monaco_RunOff",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 8.0,
+   "normalStrength": 0.36,
+   "meanBefore": 0.394,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Monaco",
+   "material": "Monaco_StreetAsphalt",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 8.0,
+   "normalStrength": 0.36,
+   "meanBefore": 0.394,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Monaco",
+   "material": "Monaco_PitLane",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 8.0,
+   "normalStrength": 0.36,
+   "meanBefore": 0.394,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Baku",
+   "material": "Baku_Asphalt",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 14.0,
+   "normalStrength": 0.36,
+   "meanBefore": 0.335,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Baku",
+   "material": "Baku_RunOff",
+   "mode": "detail",
+   "tint": 0.999,
+   "detailTiling": 8.0,
+   "normalStrength": 0.36,
+   "meanBefore": 0.401,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Baku",
+   "material": "Baku_StreetAsphalt",
+   "mode": "detail",
+   "tint": 0.999,
+   "detailTiling": 8.0,
+   "normalStrength": 0.36,
+   "meanBefore": 0.401,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Baku",
+   "material": "Baku_PitLane",
+   "mode": "detail",
+   "tint": 0.999,
+   "detailTiling": 8.0,
+   "normalStrength": 0.36,
+   "meanBefore": 0.401,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "AustinGP",
+   "material": "Austin_Asphalt",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 16.0,
+   "normalStrength": 0.35,
+   "meanBefore": 0.369,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "AustinGP",
+   "material": "Austin_AsphaltB",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 16.0,
+   "normalStrength": 0.35,
+   "meanBefore": 0.313,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "AustinGP",
+   "material": "Austin_RunOff",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 9.0,
+   "normalStrength": 0.35,
+   "meanBefore": 0.467,
+   "target": 0.467,
+   "solid": false
+  },
+  {
+   "circuit": "AustinGP",
+   "material": "Austin_StreetAsphalt",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 9.0,
+   "normalStrength": 0.35,
+   "meanBefore": 0.385,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "AustinGP",
+   "material": "Austin_PitLane",
+   "mode": "detail",
+   "tint": 0.999,
+   "detailTiling": 9.0,
+   "normalStrength": 0.35,
+   "meanBefore": 0.401,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "MonzaGP",
+   "material": "Monza_Asphalt",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 16.0,
+   "normalStrength": 0.35,
+   "meanBefore": 0.28,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "MonzaGP",
+   "material": "Monza_RunOff",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 9.0,
+   "normalStrength": 0.35,
+   "meanBefore": 0.397,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "MonzaGP",
+   "material": "Monza_StreetAsphalt",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 9.0,
+   "normalStrength": 0.35,
+   "meanBefore": 0.315,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "MonzaGP",
+   "material": "Monza_PitLane",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 9.0,
+   "normalStrength": 0.35,
+   "meanBefore": 0.315,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Interlagos",
+   "material": "Interlagos_Asphalt",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 16.0,
+   "normalStrength": 0.35,
+   "meanBefore": 0.332,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Interlagos",
+   "material": "Interlagos_RunOff",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 9.0,
+   "normalStrength": 0.35,
+   "meanBefore": 0.391,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Interlagos",
+   "material": "Interlagos_StreetAsphalt",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 9.0,
+   "normalStrength": 0.35,
+   "meanBefore": 0.344,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Interlagos",
+   "material": "Interlagos_PitLane",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 9.0,
+   "normalStrength": 0.35,
+   "meanBefore": 0.344,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "Interlagos",
+   "material": "Interlagos_RunOffPaint",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 9.0,
+   "normalStrength": 0.35,
+   "meanBefore": 0.341,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "SingaporeGP",
+   "material": "Singapore_Asphalt",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 14.0,
+   "normalStrength": 0.36,
+   "meanBefore": 0.287,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "SingaporeGP",
+   "material": "Singapore_RunOff",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 8.0,
+   "normalStrength": 0.36,
+   "meanBefore": 0.298,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "SingaporeGP",
+   "material": "Singapore_StreetAsphalt",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 8.0,
+   "normalStrength": 0.36,
+   "meanBefore": 0.298,
+   "target": 0.4,
+   "solid": false
+  },
+  {
+   "circuit": "SingaporeGP",
+   "material": "Singapore_PitLane",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 8.0,
+   "normalStrength": 0.36,
+   "meanBefore": 0.298,
+   "target": 0.4,
+   "solid": false
+  }
+ ]
+}

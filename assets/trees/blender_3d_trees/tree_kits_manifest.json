@@ -1,0 +1,1292 @@
+{
+  "trees_temperate_silverstone.glb": [
+    {
+      "node": "oak_near",
+      "species": "oak",
+      "lod": "near",
+      "tris": 384
+    },
+    {
+      "node": "oak_mid",
+      "species": "oak",
+      "lod": "mid",
+      "tris": 42
+    },
+    {
+      "node": "oak_far",
+      "species": "oak",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "ash_near",
+      "species": "ash",
+      "lod": "near",
+      "tris": 332
+    },
+    {
+      "node": "ash_mid",
+      "species": "ash",
+      "lod": "mid",
+      "tris": 38
+    },
+    {
+      "node": "ash_far",
+      "species": "ash",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "beech_near",
+      "species": "beech",
+      "lod": "near",
+      "tris": 400
+    },
+    {
+      "node": "beech_mid",
+      "species": "beech",
+      "lod": "mid",
+      "tris": 42
+    },
+    {
+      "node": "beech_far",
+      "species": "beech",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "chestnut_near",
+      "species": "chestnut",
+      "lod": "near",
+      "tris": 384
+    },
+    {
+      "node": "chestnut_mid",
+      "species": "chestnut",
+      "lod": "mid",
+      "tris": 42
+    },
+    {
+      "node": "chestnut_far",
+      "species": "chestnut",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "maple_near",
+      "species": "maple",
+      "lod": "near",
+      "tris": 328
+    },
+    {
+      "node": "maple_mid",
+      "species": "maple",
+      "lod": "mid",
+      "tris": 38
+    },
+    {
+      "node": "maple_far",
+      "species": "maple",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "willow_near",
+      "species": "willow",
+      "lod": "near",
+      "tris": 424
+    },
+    {
+      "node": "willow_mid",
+      "species": "willow",
+      "lod": "mid",
+      "tris": 42
+    },
+    {
+      "node": "willow_far",
+      "species": "willow",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "birch_near",
+      "species": "birch",
+      "lod": "near",
+      "tris": 312
+    },
+    {
+      "node": "birch_mid",
+      "species": "birch",
+      "lod": "mid",
+      "tris": 38
+    },
+    {
+      "node": "birch_far",
+      "species": "birch",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "poplar_near",
+      "species": "poplar",
+      "lod": "near",
+      "tris": 328
+    },
+    {
+      "node": "poplar_mid",
+      "species": "poplar",
+      "lod": "mid",
+      "tris": 42
+    },
+    {
+      "node": "poplar_far",
+      "species": "poplar",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "scots_pine_near",
+      "species": "scots_pine",
+      "lod": "near",
+      "tris": 340
+    },
+    {
+      "node": "scots_pine_mid",
+      "species": "scots_pine",
+      "lod": "mid",
+      "tris": 38
+    },
+    {
+      "node": "scots_pine_far",
+      "species": "scots_pine",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "corsican_pine_near",
+      "species": "corsican_pine",
+      "lod": "near",
+      "tris": 172
+    },
+    {
+      "node": "corsican_pine_mid",
+      "species": "corsican_pine",
+      "lod": "mid",
+      "tris": 42
+    },
+    {
+      "node": "corsican_pine_far",
+      "species": "corsican_pine",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "hawthorn_near",
+      "species": "hawthorn",
+      "lod": "near",
+      "tris": 24
+    },
+    {
+      "node": "hawthorn_mid",
+      "species": "hawthorn",
+      "lod": "mid",
+      "tris": 14
+    },
+    {
+      "node": "hawthorn_far",
+      "species": "hawthorn",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "blackthorn_near",
+      "species": "blackthorn",
+      "lod": "near",
+      "tris": 24
+    },
+    {
+      "node": "blackthorn_mid",
+      "species": "blackthorn",
+      "lod": "mid",
+      "tris": 14
+    },
+    {
+      "node": "blackthorn_far",
+      "species": "blackthorn",
+      "lod": "far",
+      "tris": 4
+    }
+  ],
+  "trees_temperate_monza.glb": [
+    {
+      "node": "oak_near",
+      "species": "oak",
+      "lod": "near",
+      "tris": 634
+    },
+    {
+      "node": "oak_mid",
+      "species": "oak",
+      "lod": "mid",
+      "tris": 54
+    },
+    {
+      "node": "oak_far",
+      "species": "oak",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "plane_near",
+      "species": "plane",
+      "lod": "near",
+      "tris": 706
+    },
+    {
+      "node": "plane_mid",
+      "species": "plane",
+      "lod": "mid",
+      "tris": 54
+    },
+    {
+      "node": "plane_far",
+      "species": "plane",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "chestnut_near",
+      "species": "chestnut",
+      "lod": "near",
+      "tris": 566
+    },
+    {
+      "node": "chestnut_mid",
+      "species": "chestnut",
+      "lod": "mid",
+      "tris": 54
+    },
+    {
+      "node": "chestnut_far",
+      "species": "chestnut",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "ash_near",
+      "species": "ash",
+      "lod": "near",
+      "tris": 562
+    },
+    {
+      "node": "ash_mid",
+      "species": "ash",
+      "lod": "mid",
+      "tris": 54
+    },
+    {
+      "node": "ash_far",
+      "species": "ash",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "maple_near",
+      "species": "maple",
+      "lod": "near",
+      "tris": 396
+    },
+    {
+      "node": "maple_mid",
+      "species": "maple",
+      "lod": "mid",
+      "tris": 54
+    },
+    {
+      "node": "maple_far",
+      "species": "maple",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "hornbeam_near",
+      "species": "hornbeam",
+      "lod": "near",
+      "tris": 500
+    },
+    {
+      "node": "hornbeam_mid",
+      "species": "hornbeam",
+      "lod": "mid",
+      "tris": 54
+    },
+    {
+      "node": "hornbeam_far",
+      "species": "hornbeam",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "lime_near",
+      "species": "lime",
+      "lod": "near",
+      "tris": 498
+    },
+    {
+      "node": "lime_mid",
+      "species": "lime",
+      "lod": "mid",
+      "tris": 54
+    },
+    {
+      "node": "lime_far",
+      "species": "lime",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "locust_near",
+      "species": "locust",
+      "lod": "near",
+      "tris": 428
+    },
+    {
+      "node": "locust_mid",
+      "species": "locust",
+      "lod": "mid",
+      "tris": 54
+    },
+    {
+      "node": "locust_far",
+      "species": "locust",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "poplar_near",
+      "species": "poplar",
+      "lod": "near",
+      "tris": 476
+    },
+    {
+      "node": "poplar_mid",
+      "species": "poplar",
+      "lod": "mid",
+      "tris": 54
+    },
+    {
+      "node": "poplar_far",
+      "species": "poplar",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "alder_near",
+      "species": "alder",
+      "lod": "near",
+      "tris": 406
+    },
+    {
+      "node": "alder_mid",
+      "species": "alder",
+      "lod": "mid",
+      "tris": 54
+    },
+    {
+      "node": "alder_far",
+      "species": "alder",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "scots_pine_near",
+      "species": "scots_pine",
+      "lod": "near",
+      "tris": 476
+    },
+    {
+      "node": "scots_pine_mid",
+      "species": "scots_pine",
+      "lod": "mid",
+      "tris": 86
+    },
+    {
+      "node": "scots_pine_far",
+      "species": "scots_pine",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "cedar_near",
+      "species": "cedar",
+      "lod": "near",
+      "tris": 472
+    },
+    {
+      "node": "cedar_mid",
+      "species": "cedar",
+      "lod": "mid",
+      "tris": 86
+    },
+    {
+      "node": "cedar_far",
+      "species": "cedar",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "hazel_near",
+      "species": "hazel",
+      "lod": "near",
+      "tris": 30
+    },
+    {
+      "node": "hazel_mid",
+      "species": "hazel",
+      "lod": "mid",
+      "tris": 18
+    },
+    {
+      "node": "hazel_far",
+      "species": "hazel",
+      "lod": "far",
+      "tris": 6
+    },
+    {
+      "node": "elder_near",
+      "species": "elder",
+      "lod": "near",
+      "tris": 30
+    },
+    {
+      "node": "elder_mid",
+      "species": "elder",
+      "lod": "mid",
+      "tris": 18
+    },
+    {
+      "node": "elder_far",
+      "species": "elder",
+      "lod": "far",
+      "tris": 6
+    }
+  ],
+  "trees_hillcountry_austin.glb": [
+    {
+      "node": "liveoak_near",
+      "species": "liveoak",
+      "lod": "near",
+      "tris": 496
+    },
+    {
+      "node": "liveoak_mid",
+      "species": "liveoak",
+      "lod": "mid",
+      "tris": 66
+    },
+    {
+      "node": "liveoak_far",
+      "species": "liveoak",
+      "lod": "far",
+      "tris": 12
+    },
+    {
+      "node": "postoak_near",
+      "species": "postoak",
+      "lod": "near",
+      "tris": 400
+    },
+    {
+      "node": "postoak_mid",
+      "species": "postoak",
+      "lod": "mid",
+      "tris": 58
+    },
+    {
+      "node": "postoak_far",
+      "species": "postoak",
+      "lod": "far",
+      "tris": 12
+    },
+    {
+      "node": "cedarelm_near",
+      "species": "cedarelm",
+      "lod": "near",
+      "tris": 368
+    },
+    {
+      "node": "cedarelm_mid",
+      "species": "cedarelm",
+      "lod": "mid",
+      "tris": 49
+    },
+    {
+      "node": "cedarelm_far",
+      "species": "cedarelm",
+      "lod": "far",
+      "tris": 14
+    },
+    {
+      "node": "hackberry_near",
+      "species": "hackberry",
+      "lod": "near",
+      "tris": 368
+    },
+    {
+      "node": "hackberry_mid",
+      "species": "hackberry",
+      "lod": "mid",
+      "tris": 49
+    },
+    {
+      "node": "hackberry_far",
+      "species": "hackberry",
+      "lod": "far",
+      "tris": 14
+    },
+    {
+      "node": "pecan_near",
+      "species": "pecan",
+      "lod": "near",
+      "tris": 396
+    },
+    {
+      "node": "pecan_mid",
+      "species": "pecan",
+      "lod": "mid",
+      "tris": 49
+    },
+    {
+      "node": "pecan_far",
+      "species": "pecan",
+      "lod": "far",
+      "tris": 14
+    },
+    {
+      "node": "cottonwood_near",
+      "species": "cottonwood",
+      "lod": "near",
+      "tris": 412
+    },
+    {
+      "node": "cottonwood_mid",
+      "species": "cottonwood",
+      "lod": "mid",
+      "tris": 46
+    },
+    {
+      "node": "cottonwood_far",
+      "species": "cottonwood",
+      "lod": "far",
+      "tris": 12
+    },
+    {
+      "node": "willow_near",
+      "species": "willow",
+      "lod": "near",
+      "tris": 356
+    },
+    {
+      "node": "willow_mid",
+      "species": "willow",
+      "lod": "mid",
+      "tris": 46
+    },
+    {
+      "node": "willow_far",
+      "species": "willow",
+      "lod": "far",
+      "tris": 12
+    },
+    {
+      "node": "mesquite_near",
+      "species": "mesquite",
+      "lod": "near",
+      "tris": 368
+    },
+    {
+      "node": "mesquite_mid",
+      "species": "mesquite",
+      "lod": "mid",
+      "tris": 46
+    },
+    {
+      "node": "mesquite_far",
+      "species": "mesquite",
+      "lod": "far",
+      "tris": 12
+    },
+    {
+      "node": "crape_near",
+      "species": "crape",
+      "lod": "near",
+      "tris": 432
+    },
+    {
+      "node": "crape_mid",
+      "species": "crape",
+      "lod": "mid",
+      "tris": 38
+    },
+    {
+      "node": "crape_far",
+      "species": "crape",
+      "lod": "far",
+      "tris": 12
+    },
+    {
+      "node": "juniper_near",
+      "species": "juniper",
+      "lod": "near",
+      "tris": 242
+    },
+    {
+      "node": "juniper_mid",
+      "species": "juniper",
+      "lod": "mid",
+      "tris": 52
+    },
+    {
+      "node": "juniper_far",
+      "species": "juniper",
+      "lod": "far",
+      "tris": 12
+    },
+    {
+      "node": "cypress_near",
+      "species": "cypress",
+      "lod": "near",
+      "tris": 158
+    },
+    {
+      "node": "cypress_mid",
+      "species": "cypress",
+      "lod": "mid",
+      "tris": 40
+    },
+    {
+      "node": "cypress_far",
+      "species": "cypress",
+      "lod": "far",
+      "tris": 12
+    },
+    {
+      "node": "yaupon_near",
+      "species": "yaupon",
+      "lod": "near",
+      "tris": 30
+    },
+    {
+      "node": "yaupon_mid",
+      "species": "yaupon",
+      "lod": "mid",
+      "tris": 12
+    },
+    {
+      "node": "yaupon_far",
+      "species": "yaupon",
+      "lod": "far",
+      "tris": 12
+    },
+    {
+      "node": "agarita_near",
+      "species": "agarita",
+      "lod": "near",
+      "tris": 24
+    },
+    {
+      "node": "agarita_mid",
+      "species": "agarita",
+      "lod": "mid",
+      "tris": 12
+    },
+    {
+      "node": "agarita_far",
+      "species": "agarita",
+      "lod": "far",
+      "tris": 12
+    },
+    {
+      "node": "pear_near",
+      "species": "pear",
+      "lod": "near",
+      "tris": 18
+    },
+    {
+      "node": "pear_mid",
+      "species": "pear",
+      "lod": "mid",
+      "tris": 12
+    },
+    {
+      "node": "pear_far",
+      "species": "pear",
+      "lod": "far",
+      "tris": 12
+    },
+    {
+      "node": "tuft_near",
+      "species": "tuft",
+      "lod": "near",
+      "tris": 18
+    },
+    {
+      "node": "tuft_mid",
+      "species": "tuft",
+      "lod": "mid",
+      "tris": 12
+    },
+    {
+      "node": "tuft_far",
+      "species": "tuft",
+      "lod": "far",
+      "tris": 12
+    }
+  ],
+  "trees_mediterranean_monaco.glb": [
+    {
+      "node": "phoenix_near",
+      "species": "phoenix",
+      "lod": "near",
+      "tris": 1230
+    },
+    {
+      "node": "phoenix_mid",
+      "species": "phoenix",
+      "lod": "mid",
+      "tris": 186
+    },
+    {
+      "node": "phoenix_far",
+      "species": "phoenix",
+      "lod": "far",
+      "tris": 186
+    },
+    {
+      "node": "washingtonia_near",
+      "species": "washingtonia",
+      "lod": "near",
+      "tris": 1264
+    },
+    {
+      "node": "washingtonia_mid",
+      "species": "washingtonia",
+      "lod": "mid",
+      "tris": 202
+    },
+    {
+      "node": "washingtonia_far",
+      "species": "washingtonia",
+      "lod": "far",
+      "tris": 202
+    },
+    {
+      "node": "plane_near",
+      "species": "plane",
+      "lod": "near",
+      "tris": 586
+    },
+    {
+      "node": "plane_mid",
+      "species": "plane",
+      "lod": "mid",
+      "tris": 146
+    },
+    {
+      "node": "plane_far",
+      "species": "plane",
+      "lod": "far",
+      "tris": 146
+    },
+    {
+      "node": "evergreen_near",
+      "species": "evergreen",
+      "lod": "near",
+      "tris": 564
+    },
+    {
+      "node": "evergreen_mid",
+      "species": "evergreen",
+      "lod": "mid",
+      "tris": 142
+    },
+    {
+      "node": "evergreen_far",
+      "species": "evergreen",
+      "lod": "far",
+      "tris": 142
+    },
+    {
+      "node": "olive_near",
+      "species": "olive",
+      "lod": "near",
+      "tris": 580
+    },
+    {
+      "node": "olive_mid",
+      "species": "olive",
+      "lod": "mid",
+      "tris": 160
+    },
+    {
+      "node": "olive_far",
+      "species": "olive",
+      "lod": "far",
+      "tris": 160
+    },
+    {
+      "node": "stone_pine_near",
+      "species": "stone_pine",
+      "lod": "near",
+      "tris": 680
+    },
+    {
+      "node": "stone_pine_mid",
+      "species": "stone_pine",
+      "lod": "mid",
+      "tris": 156
+    },
+    {
+      "node": "stone_pine_far",
+      "species": "stone_pine",
+      "lod": "far",
+      "tris": 156
+    },
+    {
+      "node": "aleppo_pine_near",
+      "species": "aleppo_pine",
+      "lod": "near",
+      "tris": 560
+    },
+    {
+      "node": "aleppo_pine_mid",
+      "species": "aleppo_pine",
+      "lod": "mid",
+      "tris": 148
+    },
+    {
+      "node": "aleppo_pine_far",
+      "species": "aleppo_pine",
+      "lod": "far",
+      "tris": 148
+    },
+    {
+      "node": "cypress_near",
+      "species": "cypress",
+      "lod": "near",
+      "tris": 248
+    },
+    {
+      "node": "cypress_mid",
+      "species": "cypress",
+      "lod": "mid",
+      "tris": 72
+    },
+    {
+      "node": "cypress_far",
+      "species": "cypress",
+      "lod": "far",
+      "tris": 72
+    },
+    {
+      "node": "oleander_near",
+      "species": "oleander",
+      "lod": "near",
+      "tris": 52
+    },
+    {
+      "node": "oleander_mid",
+      "species": "oleander",
+      "lod": "mid",
+      "tris": 26
+    },
+    {
+      "node": "oleander_far",
+      "species": "oleander",
+      "lod": "far",
+      "tris": 26
+    },
+    {
+      "node": "pittosporum_near",
+      "species": "pittosporum",
+      "lod": "near",
+      "tris": 48
+    },
+    {
+      "node": "pittosporum_mid",
+      "species": "pittosporum",
+      "lod": "mid",
+      "tris": 24
+    },
+    {
+      "node": "pittosporum_far",
+      "species": "pittosporum",
+      "lod": "far",
+      "tris": 24
+    },
+    {
+      "node": "bougainvillea_near",
+      "species": "bougainvillea",
+      "lod": "near",
+      "tris": 52
+    },
+    {
+      "node": "bougainvillea_mid",
+      "species": "bougainvillea",
+      "lod": "mid",
+      "tris": 26
+    },
+    {
+      "node": "bougainvillea_far",
+      "species": "bougainvillea",
+      "lod": "far",
+      "tris": 26
+    }
+  ],
+  "trees_mediterranean_baku_singapore.glb": [
+    {
+      "node": "eldar_pine_near",
+      "species": "eldar_pine",
+      "lod": "near",
+      "tris": 188
+    },
+    {
+      "node": "eldar_pine_mid",
+      "species": "eldar_pine",
+      "lod": "mid",
+      "tris": 42
+    },
+    {
+      "node": "eldar_pine_far",
+      "species": "eldar_pine",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "aleppo_pine_near",
+      "species": "aleppo_pine",
+      "lod": "near",
+      "tris": 444
+    },
+    {
+      "node": "aleppo_pine_mid",
+      "species": "aleppo_pine",
+      "lod": "mid",
+      "tris": 30
+    },
+    {
+      "node": "aleppo_pine_far",
+      "species": "aleppo_pine",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "stone_pine_near",
+      "species": "stone_pine",
+      "lod": "near",
+      "tris": 420
+    },
+    {
+      "node": "stone_pine_mid",
+      "species": "stone_pine",
+      "lod": "mid",
+      "tris": 30
+    },
+    {
+      "node": "stone_pine_far",
+      "species": "stone_pine",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "mulberry_near",
+      "species": "mulberry",
+      "lod": "near",
+      "tris": 368
+    },
+    {
+      "node": "mulberry_mid",
+      "species": "mulberry",
+      "lod": "mid",
+      "tris": 30
+    },
+    {
+      "node": "mulberry_far",
+      "species": "mulberry",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "plane_near",
+      "species": "plane",
+      "lod": "near",
+      "tris": 448
+    },
+    {
+      "node": "plane_mid",
+      "species": "plane",
+      "lod": "mid",
+      "tris": 34
+    },
+    {
+      "node": "plane_far",
+      "species": "plane",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "olive_near",
+      "species": "olive",
+      "lod": "near",
+      "tris": 400
+    },
+    {
+      "node": "olive_mid",
+      "species": "olive",
+      "lod": "mid",
+      "tris": 44
+    },
+    {
+      "node": "olive_far",
+      "species": "olive",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "cypress_near",
+      "species": "cypress",
+      "lod": "near",
+      "tris": 248
+    },
+    {
+      "node": "cypress_mid",
+      "species": "cypress",
+      "lod": "mid",
+      "tris": 72
+    },
+    {
+      "node": "cypress_far",
+      "species": "cypress",
+      "lod": "far",
+      "tris": 12
+    },
+    {
+      "node": "washingtonia_near",
+      "species": "washingtonia",
+      "lod": "near",
+      "tris": 1264
+    },
+    {
+      "node": "washingtonia_mid",
+      "species": "washingtonia",
+      "lod": "mid",
+      "tris": 202
+    },
+    {
+      "node": "washingtonia_far",
+      "species": "washingtonia",
+      "lod": "far",
+      "tris": 202
+    },
+    {
+      "node": "oleander_near",
+      "species": "oleander",
+      "lod": "near",
+      "tris": 52
+    },
+    {
+      "node": "oleander_mid",
+      "species": "oleander",
+      "lod": "mid",
+      "tris": 26
+    },
+    {
+      "node": "oleander_far",
+      "species": "oleander",
+      "lod": "far",
+      "tris": 26
+    },
+    {
+      "node": "pittosporum_near",
+      "species": "pittosporum",
+      "lod": "near",
+      "tris": 48
+    },
+    {
+      "node": "pittosporum_mid",
+      "species": "pittosporum",
+      "lod": "mid",
+      "tris": 24
+    },
+    {
+      "node": "pittosporum_far",
+      "species": "pittosporum",
+      "lod": "far",
+      "tris": 24
+    }
+  ],
+  "trees_subtropical_interlagos.glb": [
+    {
+      "node": "tipuana_near",
+      "species": "tipuana",
+      "lod": "near",
+      "tris": 444
+    },
+    {
+      "node": "tipuana_mid",
+      "species": "tipuana",
+      "lod": "mid",
+      "tris": 30
+    },
+    {
+      "node": "tipuana_far",
+      "species": "tipuana",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "figueira_near",
+      "species": "figueira",
+      "lod": "near",
+      "tris": 444
+    },
+    {
+      "node": "figueira_mid",
+      "species": "figueira",
+      "lod": "mid",
+      "tris": 30
+    },
+    {
+      "node": "figueira_far",
+      "species": "figueira",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "eucalyptus_near",
+      "species": "eucalyptus",
+      "lod": "near",
+      "tris": 444
+    },
+    {
+      "node": "eucalyptus_mid",
+      "species": "eucalyptus",
+      "lod": "mid",
+      "tris": 30
+    },
+    {
+      "node": "eucalyptus_far",
+      "species": "eucalyptus",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "araucaria_near",
+      "species": "araucaria",
+      "lod": "near",
+      "tris": 404
+    },
+    {
+      "node": "araucaria_mid",
+      "species": "araucaria",
+      "lod": "mid",
+      "tris": 34
+    },
+    {
+      "node": "araucaria_far",
+      "species": "araucaria",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "jacaranda_near",
+      "species": "jacaranda",
+      "lod": "near",
+      "tris": 420
+    },
+    {
+      "node": "jacaranda_mid",
+      "species": "jacaranda",
+      "lod": "mid",
+      "tris": 30
+    },
+    {
+      "node": "jacaranda_far",
+      "species": "jacaranda",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "cypress_near",
+      "species": "cypress",
+      "lod": "near",
+      "tris": 42
+    },
+    {
+      "node": "cypress_mid",
+      "species": "cypress",
+      "lod": "mid",
+      "tris": 4
+    },
+    {
+      "node": "cypress_far",
+      "species": "cypress",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "queen_palm_near",
+      "species": "queen_palm",
+      "lod": "near",
+      "tris": 726
+    },
+    {
+      "node": "queen_palm_mid",
+      "species": "queen_palm",
+      "lod": "mid",
+      "tris": 152
+    },
+    {
+      "node": "queen_palm_far",
+      "species": "queen_palm",
+      "lod": "far",
+      "tris": 104
+    },
+    {
+      "node": "shrub_a_near",
+      "species": "shrub_a",
+      "lod": "near",
+      "tris": 6
+    },
+    {
+      "node": "shrub_a_mid",
+      "species": "shrub_a",
+      "lod": "mid",
+      "tris": 4
+    },
+    {
+      "node": "shrub_a_far",
+      "species": "shrub_a",
+      "lod": "far",
+      "tris": 4
+    },
+    {
+      "node": "shrub_b_near",
+      "species": "shrub_b",
+      "lod": "near",
+      "tris": 6
+    },
+    {
+      "node": "shrub_b_mid",
+      "species": "shrub_b",
+      "lod": "mid",
+      "tris": 4
+    },
+    {
+      "node": "shrub_b_far",
+      "species": "shrub_b",
+      "lod": "far",
+      "tris": 4
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "brands": {
+    "OctaDezx": {
+      "primary_hex": "#071B4F",
+      "primary_rgb": [
+        7,
+        27,
+        79
+      ],
+      "secondary_hex": "#1D4ED8",
+      "accent_hex": "#64A9E4",
+      "accent_rgb": [
+        100,
+        169,
+        228
+      ],
+      "light_ink_hex": "#F1F4F7",
+      "light_ink_rgb": [
+        241,
+        244,
+        247
+      ],
+      "banner_bg_hex": "#08132E",
+      "main_icon": "octadezx_mark.png",
+      "wordmark": "octadezx_word.png"
+    },
+    "Zeriotic": {
+      "primary_hex": "#0C0C0E",
+      "primary_rgb": [
+        12,
+        12,
+        14
+      ],
+      "accent_hex": "#E6773E",
+      "accent_rgb": [
+        230,
+        119,
+        62
+      ],
+      "light_ink_hex": "#EEEFEE",
+      "light_ink_rgb": [
+        238,
+        239,
+        238
+      ],
+      "main_icon": "zeriotic_mark.png",
+      "wordmark": "zeriotic_word.png"
+    },
+    "Dezxcorp": {
+      "primary_hex": "#CBA44E",
+      "primary_rgb": [
+        203,
+        164,
+        78
+      ],
+      "dark_ink_hex": "#1F2329",
+      "dark_ink_rgb": [
+        31,
+        35,
+        41
+      ],
+      "cream_bg_hex": "#F2EFE8",
+      "cream_bg_rgb": [
+        242,
+        239,
+        232
+      ],
+      "main_icon": "dezxcorp_eagle.png"
+    },
+    "Mozzart.tech": {
+      "primary_hex": "#0F232B",
+      "primary_rgb": [
+        15,
+        35,
+        43
+      ],
+      "accent_cyan_hex": "#54B2C0",
+      "accent_cyan_rgb": [
+        84,
+        178,
+        192
+      ],
+      "accent_fire_hex": "#FF661A",
+      "accent_fire_rgb": [
+        255,
+        102,
+        26
+      ],
+      "light_ink_hex": "#EFF5F6",
+      "light_ink_rgb": [
+        239,
+        245,
+        246
+      ],
+      "main_icon": "mozzart_firesmile.png"
+    },
+    "Accert": {
+      "product_name": "Accert One",
+      "primary_hex": "#C62832",
+      "primary_rgb": [
+        198,
+        40,
+        50
+      ],
+      "dark_ink_hex": "#231D1A",
+      "dark_ink_rgb": [
+        35,
+        29,
+        26
+      ],
+      "warm_light_hex": "#EDE6D3",
+      "warm_light_rgb": [
+        237,
+        230,
+        211
+      ],
+      "accent_hex": "#B65829",
+      "accent_rgb": [
+        182,
+        88,
+        41
+      ]
+    }
+  }
+}

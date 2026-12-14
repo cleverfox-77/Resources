@@ -1,0 +1,668 @@
+{
+ "textures": [
+  {
+   "path": "Assets/Models/Circuits/Bahrain/MobileTextures/srgb_image_000.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Bahrain/MobileTextures/srgb_image_004.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Bahrain/MobileTextures/srgb_image_006.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Bahrain/MobileTextures/srgb_image_104.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/COTA2012/MobileTextures/srgb_image_074.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/COTA2012/MobileTextures/srgb_image_091.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/COTA2012/MobileTextures/srgb_image_107.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/COTA2012/MobileTextures/srgb_image_113.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/COTA2012/MobileTextures/srgb_image_120.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/COTA2012/MobileTextures/srgb_image_121.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/COTA2012/MobileTextures/srgb_image_124.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/COTA2012/MobileTextures/srgb_image_125.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/COTA2012/MobileTextures/srgb_image_126.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/COTA2012/MobileTextures/srgb_image_127.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/COTA2012/MobileTextures/srgb_image_129.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/COTA2012/MobileTextures/srgb_image_130.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/COTA2012/MobileTextures/srgb_image_131.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/COTA2012/MobileTextures/srgb_image_132.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/COTA2012/MobileTextures/srgb_image_133.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/COTA2012/MobileTextures/srgb_image_134.png",
+   "cutoff": 0.3
+  },
+  {
+   "path": "Assets/Models/Circuits/COTA2012/MobileTextures/srgb_image_135.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/COTA2012/MobileTextures/srgb_image_137.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Monza2020/MobileTextures/srgb_image_020.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Monza2020/MobileTextures/srgb_image_029.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Monza2020/MobileTextures/srgb_image_030.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Monza2020/MobileTextures/srgb_image_031.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Monza2020/MobileTextures/srgb_image_032.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Monza2020/MobileTextures/srgb_image_048.png",
+   "cutoff": 0.34
+  },
+  {
+   "path": "Assets/Models/Circuits/Monza2020/MobileTextures/srgb_image_049.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Monza2020/MobileTextures/srgb_image_050.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Monza2020/MobileTextures/srgb_image_051.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Monza2020/MobileTextures/srgb_image_052.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Monza2020/MobileTextures/srgb_image_053.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Monza2020/MobileTextures/srgb_image_054.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Monza2020/MobileTextures/srgb_image_055.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Monza2020/MobileTextures/srgb_image_056.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Monza2020/MobileTextures/srgb_image_057.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/NurburgringGP2016/MobileTextures/srgb_image_018.png",
+   "cutoff": 0.34
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_foliage_hedge.png",
+   "cutoff": 0.34
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_foliage_tree8.png",
+   "cutoff": 0.34
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_025.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_052.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_056.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_075.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_086.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_089.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_106.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_115.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_183.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_261.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_265.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_266.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_267.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_268.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_269.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_270.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_271.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_272.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_273.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_274.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_275.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_276.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_277.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_278.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_279.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_280.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_281.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_282.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_284.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_285.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_286.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_287.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_289.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_290.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_291.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_292.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_295.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_296.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_297.png",
+   "cutoff": 0.34
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_298.png",
+   "cutoff": 0.34
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_299.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_301.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_303.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_304.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_305.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_307.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_308.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_309.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_315.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_316.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/Suzuka2001/MobileTextures/srgb_image_317.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_029.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_034.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_053.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_068.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_072.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_079.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_084.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_117.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_122.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_127.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_131.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_132.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_136.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_139.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_140.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_141.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_142.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_173.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_176.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_178.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_180.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_181.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_182.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_184.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_185.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_186.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_187.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_188.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_189.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_190.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_191.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_192.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_193.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/YasMarina2021/MobileTextures/srgb_image_194.png",
+   "cutoff": 0.4
+  },
+  {
+   "path": "Assets/Models/Circuits/SilverstoneGP/MobileTextures/srgb_silverstone_fence.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/SilverstoneGP/MobileTextures/srgb_silverstone_nature_foliage_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/SilverstoneGP/MobileTextures/srgb_silverstone_foliage_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/SilverstoneGP/MobileTextures/srgb_silverstone_photo_foliage_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/SilverstoneGP/MobileTextures/srgb_silverstone_props2_crowd_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/Monaco/MobileTextures/srgb_monaco_fence.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/Monaco/MobileTextures/srgb_monaco_bld_railing.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/Monaco/MobileTextures/srgb_monaco_prop_foliage.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/Monaco/MobileTextures/srgb_monaco_foliage_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/Monaco/MobileTextures/srgb_monaco_photo_foliage_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/Monaco/MobileTextures/srgb_monaco_props2_yacht_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/Monaco/MobileTextures/srgb_monaco_props2_crowd_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/Baku/MobileTextures/srgb_baku_bld_railing.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/Baku/MobileTextures/srgb_baku_fence.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/Baku/MobileTextures/srgb_baku_nature_foliage_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/Baku/MobileTextures/srgb_baku_foliage_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/Baku/MobileTextures/srgb_baku_trees_photo_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/Baku/MobileTextures/srgb_baku_props2_crowd_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/Baku/MobileTextures/srgb_baku_props2_yacht_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/AustinGP/MobileTextures/srgb_austin_trackside_fence.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/AustinGP/MobileTextures/srgb_austin_lm_crowd_ga.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/AustinGP/MobileTextures/srgb_austin_lm_diagrid.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/AustinGP/MobileTextures/srgb_austin_nature_foliage_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/AustinGP/MobileTextures/srgb_austin_photo_foliage_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/AustinGP/MobileTextures/srgb_austin_props2_crowd_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/MonzaGP/MobileTextures/srgb_monza_fence.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/MonzaGP/MobileTextures/srgb_monza_lm_nov17_steel.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/MonzaGP/MobileTextures/srgb_monza_nature_foliage_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/MonzaGP/MobileTextures/srgb_monza_foliage_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/MonzaGP/MobileTextures/srgb_monza_props2_crowd_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/Interlagos/MobileTextures/srgb_interlagos_bld_railing.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/Interlagos/MobileTextures/srgb_interlagos_fence.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/Interlagos/MobileTextures/srgb_interlagos_lm_crowd_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/Interlagos/MobileTextures/srgb_interlagos_trees_photo_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/Interlagos/MobileTextures/srgb_interlagos_props2_crowd_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/Interlagos/MobileTextures/srgb_interlagos_props2_yacht_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/SingaporeGP/MobileTextures/srgb_singapore_bld_railing.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/SingaporeGP/MobileTextures/srgb_singapore_fence.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/SingaporeGP/MobileTextures/srgb_baku_trees_photo_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/SingaporeGP/MobileTextures/srgb_singapore_props2_crowd_2k.png",
+   "cutoff": 0.5
+  },
+  {
+   "path": "Assets/Models/Circuits/SingaporeGP/MobileTextures/srgb_singapore_props2_yacht_2k.png",
+   "cutoff": 0.5
+  }
+ ]
+}
